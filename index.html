@@ -90,6 +90,7 @@ p{margin:0}
 /* droga okładek */
 .droga{position:absolute;top:0;bottom:0;right:0;left:calc(max(24px,(100vw - var(--w))/2 + 24px) + 600px);container-type:size;z-index:1}
 .droga svg.linia,.droga svg.gora{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.droga svg.gora{overflow:hidden}
 .droga .k{position:absolute;width:min(25cqw,30cqh);aspect-ratio:2/3;transform:translate(-50%,-50%);border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06);overflow:hidden;transition:transform .35s}
 .droga .k img{width:100%;height:100%;object-fit:cover}
 .droga a.k:hover{transform:translate(-50%,-53%)}
@@ -323,7 +324,7 @@ section{padding:96px 0}
  .szukaj .btn span{display:none}.szukaj .btn{padding:0 16px}
  .hero h1{font-size:clamp(30px,8.4vw,40px)}
  .hero p.l{font-size:16px;margin-top:12px}
- .szukaj{margin-top:18px}
+ .szukaj{margin-top:24px}
  .podp,.hfakty{display:none}
  .nag{flex-direction:column;align-items:flex-start;margin-bottom:28px}
  .strz{display:none}
@@ -388,7 +389,7 @@ section{padding:96px 0}
 <main>
 <section class="hero" style="padding:0" id="szukaj">
 <div class="droga" aria-hidden="false">
-<svg class="gora" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-30 112 L4 86 L16 92 L36 62 L46 68 L66 38 L74 44 L92 11 L104 26 L130 112Z" fill="#1b4f8f" opacity=".5"/><path d="M-30 112 L20 96 L40 100 L62 74 L74 80 L100 52 L130 112Z" fill="#123d72" opacity=".55"/></svg>
+<svg class="gora" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-30 100 L4 86 L16 92 L36 62 L46 68 L66 38 L74 44 L92 11 L104 26 L130 100Z" fill="#1b4f8f" opacity=".5"/><path d="M-30 100 L20 96 L40 100 L62 74 L74 80 L100 52 L130 100Z" fill="#123d72" opacity=".55"/></svg>
 <svg class="linia" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M5 88 L17 72 L34 60 L51 48 L68 36 L84 25 L92 11" fill="none" stroke="#0082eb" stroke-width="4" vector-effect="non-scaling-stroke" stroke-dasharray="0.5 11" stroke-linecap="round"/></svg>
 <span class="start" style="left:5%;top:88%"></span><span class="meta" style="left:92%;top:11%"></span>
 <span class="k" style="left:17%;top:72%;z-index:2"><img src="img/angielski-640.webp" srcset="img/angielski-400.webp 400w, img/angielski-640.webp 640w" sizes="(max-width:760px) 32vw, 16vw" width="640" height="960" alt="Okładka: Angielski dla początkujących" loading="lazy" draggable="false"></span><span class="k" style="left:34%;top:60%;z-index:3"><img src="img/gotowanie-640.webp" srcset="img/gotowanie-400.webp 400w, img/gotowanie-640.webp 640w" sizes="(max-width:760px) 32vw, 16vw" width="640" height="960" alt="Okładka: Gotowanie dla początkujących" draggable="false"></span><a class="k" href="programowanie-dla-poczatkujacych.html" style="left:51%;top:48%;z-index:4"><img src="img/programowanie-640.webp" srcset="img/programowanie-400.webp 400w, img/programowanie-640.webp 640w" sizes="(max-width:760px) 32vw, 16vw" width="640" height="960" alt="Okładka: Programowanie dla początkujących" fetchpriority="high" draggable="false"></a><span class="k" style="left:68%;top:36%;z-index:5"><img src="img/fotografia-640.webp" srcset="img/fotografia-400.webp 400w, img/fotografia-640.webp 640w" sizes="(max-width:760px) 32vw, 16vw" width="640" height="960" alt="Okładka: Fotografia dla początkujących" draggable="false"></span><span class="k" style="left:84%;top:25%;z-index:6"><img src="img/inwestowanie-640.webp" srcset="img/inwestowanie-400.webp 400w, img/inwestowanie-640.webp 640w" sizes="(max-width:760px) 32vw, 16vw" width="640" height="960" alt="Okładka: Inwestowanie dla początkujących" draggable="false"></span></div>
